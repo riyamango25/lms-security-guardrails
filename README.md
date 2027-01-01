@@ -29,4 +29,4 @@ The project uses synthetic template-generated data and simplified adaptations. I
 
 ## Report
 
-See the HTML report in the `report/` directory.
+See the HTML report in the `Report/` directory.
